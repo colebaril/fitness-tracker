@@ -1,0 +1,12 @@
+name: ohbs
+title: ohbs
+username: colewb
+account: colewb
+server: shinyapps.io
+hostUrl: https://api.shinyapps.io/v1
+appId: 14511423
+bundleId: 10183546
+url: https://colewb.shinyapps.io/ohbs/
+version: 1
+asMultiple: FALSE
+asStatic: FALSE
